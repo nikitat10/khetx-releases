@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Khet X</title>
+<style>
+  :root {
+    --paper:#f7f6f0; --card:#fffefa; --ink:#141a16; --soft:#3d4740;
+    --mute:#6d7970; --rule:#e2ded1; --green:#2a7d4a; --clay:#c1481f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#10130f; --card:#171b15; --ink:#e9ece4; --soft:#bcc4b8;
+            --mute:#838d80; --rule:#2b3128; --green:#6cbb8a; --clay:#f0855c; }
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--paper); color:var(--ink);
+    font:400 17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased; padding:28px 20px 64px;
+  }
+  .wrap { max-width:560px; margin:0 auto; }
+  .eyebrow {
+    font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.18em; text-transform:uppercase; color:var(--green);
+    font-weight:700; margin:0 0 10px;
+  }
+  h1 { font-size:32px; line-height:1.15; letter-spacing:-.02em; margin:0 0 12px; }
+  .lede { color:var(--soft); margin:0 0 28px; }
+
+  .btn {
+    display:block; background:var(--green); color:#fff; text-decoration:none;
+    text-align:center; padding:20px 24px; border-radius:12px; font-size:19px;
+    font-weight:700; letter-spacing:.01em;
+  }
+  .btn small { display:block; font-weight:500; font-size:14px; opacity:.9; margin-top:4px; }
+  .btn:active { opacity:.85; }
+
+  .warn {
+    background:var(--card); border:1px solid var(--rule);
+    border-left:3px solid var(--clay); border-radius:0 8px 8px 0;
+    padding:14px 16px; margin:20px 0 0; font-size:15px; color:var(--soft);
+  }
+  .warn b { color:var(--ink); }
+
+  h2 {
+    font-size:13px; font-family:ui-monospace,"SF Mono",Menlo,monospace;
+    letter-spacing:.1em; text-transform:uppercase; color:var(--green);
+    margin:40px 0 14px;
+  }
+  ol { margin:0; padding-left:22px; }
+  li { margin-bottom:14px; color:var(--soft); }
+  li b { color:var(--ink); }
+  .q { margin-bottom:18px; }
+  .q p { margin:4px 0 0; color:var(--soft); font-size:15px; }
+  .q strong { color:var(--ink); font-size:15px; }
+  footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--rule);
+           font-size:13px; color:var(--mute); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Khet X &middot; field test</p>
+  <h1>Install the app</h1>
+  <p class="lede">Soil sensing and irrigation advice. Android phones only.</p>
+
+  <a class="btn" href="https://github.com/nikitat10/khetx-releases/releases/latest/download/khetx.apk">
+    Download Khet X
+    <small>118 MB &middot; takes 2&ndash;5 minutes</small>
+  </a>
+
+  <div class="warn">
+    <b>The download looks like nothing is happening.</b> It is 118 MB, so the
+    button may sit still for a minute or two before your phone shows any
+    progress. Tap it once and wait. Use Wi-Fi if you can.
+  </div>
+
+  <h2>After it downloads</h2>
+  <ol>
+    <li><b>Open the downloaded file.</b> Look in your notifications, or in
+      Files &rarr; Downloads &rarr; <code>khetx.apk</code>.</li>
+    <li><b>Allow installs from this source.</b> Android will ask once, naming
+      your browser. This is normal for an app that does not come from the Play
+      Store. You can switch it off again afterwards.</li>
+    <li><b>If Play Protect warns you</b>, choose <b>Install anyway</b>. It warns
+      about every app not distributed through the Play Store.</li>
+    <li><b>Open Khet X</b> from your app list and sign in with your phone
+      number.</li>
+  </ol>
+
+  <h2>If it will not install</h2>
+
+  <div class="q">
+    <strong>&ldquo;App not installed&rdquo;</strong>
+    <p>An older Khet X is still on the phone. Settings &rarr; Apps &rarr; search
+      &ldquo;Khet&rdquo;, uninstall it, then open the file again.</p>
+  </div>
+
+  <div class="q">
+    <strong>&ldquo;There was a problem parsing the package&rdquo;</strong>
+    <p>The download did not finish. Delete the file and download it again on a
+      stronger connection.</p>
+  </div>
+
+  <div class="q">
+    <strong>Nothing happens when you tap the file</strong>
+    <p>Your phone needs permission to install from that app: Settings &rarr;
+      Apps &rarr; <i>the browser you used</i> &rarr; Install unknown apps &rarr;
+      allow.</p>
+  </div>
+
+  <div class="q">
+    <strong>You downloaded a ZIP</strong>
+    <p>That is the source code, not the app, and it cannot be installed. Use the
+      green button above, which downloads the app directly.</p>
+  </div>
+
+  <h2>What you need</h2>
+  <ol>
+    <li>Android 7.0 or later, 64-bit &mdash; nearly every phone sold since 2017.</li>
+    <li>About 250 MB free storage.</li>
+    <li>The SHOOL soil sensor, to take readings. Everything else &mdash; plots,
+      past readings, the soil map &mdash; works without it.</li>
+  </ol>
+
+  <footer>
+    Reporting a problem? Include your phone model, the app version from the
+    profile screen, and what you were doing at the time.
+  </footer>
+</div>
+</body>
+</html>
